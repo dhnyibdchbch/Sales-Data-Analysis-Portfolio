@@ -57,11 +57,7 @@ Market Survey Strategy — Developed a structured market survey plan covering bo
 Competitive Product Review — Built a product benchmarking template tracking competitor pricing and observations across Food & Beverages (vegetable oil, sugar, biscuits, drinks, cornflakes) and Body Care/Non-Food categories (deodorants, soaps, insecticides, air fresheners) — gathering real market pricing data such as competitor sugar products at ₦800 per unit.
 Reporting Templates — Created report samples to track outstanding customer payments, overdue accounts, and sales KPIs per salesperson per cycle.
 <img width="2001" height="1125" alt="slide-1" src="https://github.com/user-attachments/assets/7b60cc89-c63b-4767-84dc-efccbfa03ebc" />
-<img width="2001" height="1125" alt="slide-6" src="https://github.com/user-attachments/assets/eb69950f-2b8f-4a49-9a66-07f01876e15a" />
-<img width="2001" height="1125" alt="slide-5" src="https://github.com/user-attachments/assets/a4e4150b-2809-4d71-adf6-906b050bf31f" />
-<img width="2001" height="1125" alt="slide-4" src="https://github.com/user-attachments/assets/0b50ecc3-6052-4ded-a601-6e70a982dda6" />
-<img width="2001" height="1125" alt="slide-3" src="https://github.com/user-attachments/assets/b7ccc437-17a7-44f9-b37e-c2341d7a09b1" />
-<img width="2001" height="1125" alt="slide-2" src="https://github.com/user-attachments/assets/fc513063-d0a4-43e8-923c-ea6d3798b61d" />
+<img width="2001" height="1125" alt="slide-2" src="https://github.com/user-attachments/assets/269cdfad-16ce-493a-87c1-87bcfd0f3cb8" />
 
 
 ## Monthly Sales Growth & Incentive Model:  
