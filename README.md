@@ -30,6 +30,8 @@ Power BI Built a multi-page Power BI dashboard for regional sales tracking at Ma
 aggregating data across Nigeria, Uganda, and Tanzania. Dashboard enabled market heads to 
 monitor brand performance, expiry risk, and stock movement in real time, reducing manual 
 reporting time by approximately 40%. 
+<img width="1492" height="835" alt="Big Mart" src="https://github.com/user-attachments/assets/f604dd53-1325-49b6-9fe0-dda0228fc950" />
+
 ## Monthly Sales Growth & Incentive Model:  
 Excel Designed an Excel-based model to track monthly sales growth against targets and 
 calculate promoter incentive payouts. Model standardized a previously manual process and 
