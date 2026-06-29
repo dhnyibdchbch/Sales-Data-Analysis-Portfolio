@@ -25,12 +25,27 @@ I enjoy turning raw data into meaningful insights using:
 
 ## Projects
 
-## FMCG Sales Performance Dashboard:  
-Power BI Built a multi-page Power BI dashboard for regional sales tracking at Mars Wrigley, 
-aggregating data across Nigeria, Uganda, and Tanzania. Dashboard enabled market heads to 
-monitor brand performance, expiry risk, and stock movement in real time, reducing manual 
-reporting time by approximately 40%. 
+## FMCG Sales Performance Power Bi Dashboard:  
+I Built a multi-page Power BI dashboard for regional sales tracking at Big Mart store, 
+This dashboard provides an overview of product and outlet sales performance across a 9-year period. It highlights key sales trends, top-performing categories, outlet performance, and customer preferences based on product fat content.
+Key Insights:
+-Total sales generated amounted to 19M.
+-Fruits & Vegetables emerged as the highest-performing product category.
+-Others recorded the lowest sales performance among all categories.
+-Supermarket Type1 was the leading outlet type, contributing 69.48% of total sales.
+-Low-Fat products generated 11.2M in sales, making them the most preferred product segment.
+-The highest outlet sales were recorded in 1985, while the lowest sales occurred in 1998
 <img width="1492" height="835" alt="Big Mart" src="https://github.com/user-attachments/assets/f604dd53-1325-49b6-9fe0-dda0228fc950" />
+
+## FMCG Sales Performance Power Bi Dashboard: 
+This report provides a comprehensive analysis of the company’s total sales performance from 2022 to 2024. The analysis covers sales performance across different channels, categories, SKUs, and regions using both sales value and units sold as key performance indicators.
+The report highlights:
+Channel Performance Analysis (Value and Units Sold)
+Category Performance Analysis (Value and Units Sold)
+SKU Performance Analysis
+Regional Performance Analysis (Value and Units Sold)
+Year-on-Year Growth Trends from 2022 to 2024
+<img width="1482" height="835" alt="image" src="https://github.com/user-attachments/assets/3ed2abf5-d2f0-47ad-8aa6-9bccb295b0da" />
 
 ## Monthly Sales Growth & Incentive Model:  
 Excel Designed an Excel-based model to track monthly sales growth against targets and 
