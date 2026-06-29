@@ -49,6 +49,15 @@ Regional Performance Analysis (Value and Units Sold)
 Year-on-Year Growth Trends from 2022 to 2024
 <img width="1482" height="835" alt="image" src="https://github.com/user-attachments/assets/3ed2abf5-d2f0-47ad-8aa6-9bccb295b0da" />
 
+ ##Sales Operations & Market Intelligence Research
+I Conducted end-to-end data research and operational analysis for a growing FMCG company, developing a structured framework to improve sales force performance, market visibility, and competitive intelligence.
+What I Did:
+Sales Performance Framework — Designed a weighted scorecard system to evaluate salespeople across four KPIs: Sales Target Achievement (60%), Route Coverage (10%), Effective Coverage (15%), and Product Distribution (15%), enabling objective ranking and performance reviews across multiple territories (Lagos, Abuja, Port Harcourt).
+Market Survey Strategy — Developed a structured market survey plan covering both Modern Trade and Open Market channels, including route planning, store listing, competitor product pricing observation, and a data collection system using Google Sheets and WhatsApp groups.
+Competitive Product Review — Built a product benchmarking template tracking competitor pricing and observations across Food & Beverages (vegetable oil, sugar, biscuits, drinks, cornflakes) and Body Care/Non-Food categories (deodorants, soaps, insecticides, air fresheners) — gathering real market pricing data such as competitor sugar products at ₦800 per unit.
+Reporting Templates — Created report samples to track outstanding customer payments, overdue accounts, and sales KPIs per salesperson per cycle.
+
+
 ## Monthly Sales Growth & Incentive Model:  
 Excel Designed an Excel-based model to track monthly sales growth against targets and 
 calculate promoter incentive payouts. Model standardized a previously manual process and 
