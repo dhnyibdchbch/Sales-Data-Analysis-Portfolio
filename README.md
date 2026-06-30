@@ -58,6 +58,10 @@ Competitive Product Review — Built a product benchmarking template tracking co
 Reporting Templates — Created report samples to track outstanding customer payments, overdue accounts, and sales KPIs per salesperson per cycle.
 <img width="2001" height="1125" alt="slide-1" src="https://github.com/user-attachments/assets/7b60cc89-c63b-4767-84dc-efccbfa03ebc" />
 <img width="2001" height="1125" alt="slide-2" src="https://github.com/user-attachments/assets/269cdfad-16ce-493a-87c1-87bcfd0f3cb8" />
+<img width="2001" height="1125" alt="slide-3" src="https://github.com/user-attachments/assets/8a065d30-34db-4f7c-ae18-8bcea06b7b24" />
+<img width="2001" height="1125" alt="slide-4" src="https://github.com/user-attachments/assets/2891ecad-377c-4537-8a97-0e5525a8e228" />
+<img width="2001" height="1125" alt="slide-5" src="https://github.com/user-attachments/assets/6119fc29-5ad6-4052-b511-78a74c617300" />
+<img width="2001" height="1125" alt="slide-6" src="https://github.com/user-attachments/assets/2f7fbf8c-dd8b-494d-8eed-8f6e52f04b72" />
 
 
 ## Monthly Sales Growth & Incentive Model:  
