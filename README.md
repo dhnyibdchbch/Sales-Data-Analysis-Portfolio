@@ -2,7 +2,7 @@
 My Sales/Data Analysis Portfolio showcasing Excel, SQL, Power BI and Power Point projects.
 
 Hi, I'm Damilola Inusa 
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/2f57f1c4-d441-4dad-8d96-5a59090656c1" />
+
 
 ## Data Analyst
 
