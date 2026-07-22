@@ -32,13 +32,14 @@ I transform raw sales data into actionable insights using **Excel, SQL, Power BI
 - Pivot Tables
 - Google Sheets
 
-  ## 💼 Professional Experience Highlights
+ ## 💼 Professional Experience Highlights
 
-- Analyzed FMCG sales performance across regions, channels, and SKUs to support commercial decision-making.
-- Developed sales tracking reports and dashboards for monitoring targets, achievements, and performance gaps.
-- Built incentive tracking models to support accurate reward calculations for sales teams.
-- Conducted market intelligence research covering competitor pricing, product availability, and market trends.
-- Improved reporting processes using Excel automation, Power BI dashboards, and structured data collection systems.
+- Analyzed FMCG sales data across regions, channels, and SKUs to identify performance trends and growth opportunities.
+- Developed automated sales reports tracking targets, achievements, coverage, and performance gaps for commercial teams.
+- Built incentive and reward tracking models that improved accuracy in sales team payout calculations.
+- Designed market intelligence frameworks to capture competitor pricing, product availability, and retail insights.
+- Created structured reporting systems using Excel, Power BI, Google Sheets, and data collection tools to improve decision-making.
+- Supported commercial claims analysis, promotional tracking, and trade scheme reporting to improve business recovery and accountability.
 
 ## Projects
 
@@ -116,6 +117,13 @@ supported accurate, timely incentive disbursements for a 20+ person promoter tea
 
 <img width="1306" height="399" alt="Team Score Card" src="https://github.com/user-attachments/assets/88ce0483-1e75-48a9-8380-d1e222a41878" />
 
+# 🏆 Business Impact
+
+- Reduced outstanding FMCG claims exposure from ₦240M to ₦93M through detailed expiry and sales reconciliation analysis.
+- Improved sales performance visibility by developing KPI scorecards and dashboard reporting for regional sales teams.
+- Supported incentive management for 20+ sales promoters through automated performance tracking models.
+- Improved market intelligence processes through structured competitor pricing and product availability research.
+
 ## 🌱 Currently Learning
 
 - Advanced SQL
@@ -135,7 +143,7 @@ I am open to opportunities in:
 
 📧 Email: damilola.inusa@gmail.com
 
-🔗 LinkedIn: [Damilola Inusa](https://www.linkedin.com/in/damilola-inusa/)
+🔗 LinkedIn: (https://www.linkedin.com/in/damilola-inusa/)
 
 💻 GitHub: [Sales Data Analysis Portfolio](https://github.com/dhnyibdchbch/Sales-Data-Analysis-Portfolio)
 
