@@ -1,30 +1,40 @@
-# Sales-Data-Analysis-Portfolio
-Hi, I'm Damilola Inusa 
-I turn raw sales data into clear, actionable insights using Excel, SQL, Power BI, and PowerPoint — helping commercial teams hit targets and make confident decisions.
+# 📊 Sales Data Analysis Portfolio
+
+Hi, I'm **Damilola Inusa**, a Data Analyst with experience in FMCG sales analytics, commercial reporting, and business intelligence.
+
+I transform raw sales data into actionable insights using **Excel, SQL, Power BI, and PowerPoint**, helping commercial teams understand performance, identify opportunities, and make data-driven decisions.
 
 ## Data Analyst
 
 I enjoy turning raw data into meaningful insights using:
 
-- Excel
-- SQL
-- Power BI
-- Power Point
-- Google Sheet
+![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green?style=for-the-badge&logo=microsoftexcel)
+![SQL](https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge&logo=mysql)
+![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow?style=for-the-badge&logo=powerbi)
 
-## Skills
+## 🛠️ Technical Skills
+
+### Data Analysis
 - Data Cleaning
-- Data Visualization
-- Dashboard Design
-- SQL Queries
-- Power Query
-- Pivot Tables
+- Exploratory Data Analysis
 - Statistical Analysis
 - Data Research
 
+### Visualization & Reporting
+- Power BI Dashboard Development
+- Excel Dashboard Design
+- PowerPoint Business Reporting
+
+### Data Tools
+- Microsoft Excel
+- SQL
+- Power Query
+- Pivot Tables
+- Google Sheets
+
 ## Projects
 
-## FMCG Sales Performance Power Bi Dashboard:  
+## 📈 Big Mart Sales Performance Dashboard (Power BI):  
 I Built a multi-page Power BI dashboard for regional sales tracking at Big Mart store, 
 This dashboard provides an overview of product and outlet sales performance across a 9-year period. It highlights key sales trends, top-performing categories, outlet performance, and customer preferences based on product fat content.
 
@@ -39,7 +49,7 @@ This dashboard provides an overview of product and outlet sales performance acro
 
 <img width="1492" height="835" alt="Big Mart" src="https://github.com/user-attachments/assets/f604dd53-1325-49b6-9fe0-dda0228fc950" />
 
-## FMCG Sales Performance Power Bi Dashboard: 
+## 📊 FMCG Sales Performance Dashboard (Power BI): 
 
 This report provides a comprehensive analysis of the company’s total sales performance from 2022 to 2024. The analysis covers sales performance across different channels, categories, SKUs, and regions using both sales value and units sold as key performance indicators.
 ## The report highlights:
@@ -78,14 +88,28 @@ supported accurate, timely incentive disbursements for a 20+ person promoter tea
 
 <img width="1306" height="399" alt="Team Score Card" src="https://github.com/user-attachments/assets/88ce0483-1e75-48a9-8380-d1e222a41878" />
 
+## 🌱 Currently Learning
 
-## Contact
+- Advanced SQL
+- Power BI Data Modeling
+- Data Analytics Automation with AI
+
+## 📫 Contact Me
+
 Let's work together.
-Open to sales analyst, commercial analyst, and data analyst roles — full-time, contract, or consulting. 
-Email: damilola.inusa@gmail.com
-Linkedin: (https://www.linkedin.com/in/damilola-inusa/)
-CV: 
 
+I am open to opportunities in:
+
+- Data Analyst
+- Sales Analyst
+- Commercial Analyst
+- Business Intelligence roles
+
+📧 Email: damilola.inusa@gmail.com
+
+🔗 LinkedIn: [Damilola Inusa](https://www.linkedin.com/in/damilola-inusa/)
+
+💻 GitHub: [Sales Data Analysis Portfolio](https://github.com/dhnyibdchbch/Sales-Data-Analysis-Portfolio)
 
 LinkedIn: www.linkedin.com/in/damilola-inusa
 Email: damilola.inusa@gmail.com
