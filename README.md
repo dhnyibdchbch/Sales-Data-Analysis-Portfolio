@@ -1,4 +1,4 @@
-# 📊 Sales Data Analysis Portfolio
+# 📊  damilola_Inusa Sales/Data Analysis Portfolio
 
 Hi, I'm **Damilola Inusa**, a Data Analyst with experience in FMCG sales analytics, commercial reporting, and business intelligence.
 
@@ -62,7 +62,8 @@ Year-on-Year Growth Trends from 2022 to 2024
 
 <img width="1482" height="835" alt="image" src="https://github.com/user-attachments/assets/3ed2abf5-d2f0-47ad-8aa6-9bccb295b0da" />
 
- ##Sales Operations & Market Intelligence Research
+
+ ## Sales Operations & Market Intelligence Research
 I Conducted end-to-end data research and operational analysis for a growing FMCG company, developing a structured framework to improve sales force performance, market visibility, and competitive intelligence.
 
 ## What I Did:
