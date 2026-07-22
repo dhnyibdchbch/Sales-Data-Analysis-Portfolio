@@ -75,13 +75,32 @@ Year-on-Year Growth Trends from 2022 to 2024
 I Conducted end-to-end data research and operational analysis for a growing FMCG company, developing a structured framework to improve sales force performance, market visibility, and competitive intelligence.
 
 ## What I Did:
-Sales Performance Framework 
+## 📊 Sales Performance Framework
 
-— Designed a weighted scorecard system to evaluate salespeople across four KPIs: Sales Target Achievement (60%), Route Coverage (10%), Effective Coverage (15%), and Product Distribution (15%), enabling objective ranking and performance reviews across multiple territories (Lagos, Abuja, Port Harcourt).
-— Developed a structured market survey plan covering both Modern Trade and Open Market channels, including route planning, store listing, competitor product pricing observation, and a data collection system using Google Sheets and WhatsApp groups.
- — Built a product benchmarking template tracking competitor pricing and observations across Food & Beverages (vegetable oil, sugar, biscuits, drinks, cornflakes) and Body Care/Non-Food categories (deodorants, soaps, insecticides, air fresheners) 
- — gathering real market pricing data such as competitor sugar products at ₦800 per unit.
- — Created report samples to track outstanding customer payments, overdue accounts, and sales KPIs per salesperson per cycle.
+- Designed a weighted scorecard system to evaluate salespeople across four KPIs:
+  - Sales Target Achievement (60%)
+  - Route Coverage (10%)
+  - Effective Coverage (15%)
+  - Product Distribution (15%)
+
+  This enabled objective ranking and performance reviews across multiple territories including Lagos, Abuja, and Port Harcourt.
+
+- Developed a structured market survey plan covering both Modern Trade and Open Market channels, including:
+  - Route planning
+  - Store listing
+  - Competitor product pricing observation
+  - Data collection system using Google Sheets and WhatsApp groups
+
+- Built a product benchmarking template to track competitor pricing and market observations across:
+  - Food & Beverages (vegetable oil, sugar, biscuits, drinks, cornflakes)
+  - Body Care & Non-Food categories (deodorants, soaps, insecticides, air fresheners)
+
+  The analysis captured real market pricing data, including competitor sugar products priced at ₦800 per unit.
+
+- Created sales performance reports to monitor:
+  - Outstanding customer payments
+  - Overdue accounts
+  - Sales KPIs per salesperson and sales cycle
 <img width="2001" height="1125" alt="slide-1" src="https://github.com/user-attachments/assets/7b60cc89-c63b-4767-84dc-efccbfa03ebc" />
 <img width="2001" height="1125" alt="slide-2" src="https://github.com/user-attachments/assets/269cdfad-16ce-493a-87c1-87bcfd0f3cb8" />
 <img width="2001" height="1125" alt="slide-3" src="https://github.com/user-attachments/assets/8a065d30-34db-4f7c-ae18-8bcea06b7b24" />
