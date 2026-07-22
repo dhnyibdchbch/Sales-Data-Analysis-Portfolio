@@ -1,4 +1,4 @@
-# 📊  damilola_Inusa Sales/Data Analysis Portfolio
+# 📊 Damilola Inusa | Sales & Data Analytics Portfolio
 
 Hi, I'm **Damilola Inusa**, a Data Analyst with experience in FMCG sales analytics, commercial reporting, and business intelligence.
 
@@ -6,7 +6,7 @@ I transform raw sales data into actionable insights using **Excel, SQL, Power BI
 
 ## Data Analyst
 
-I enjoy turning raw data into meaningful insights using:
+## 🚀 Tools & Technologies
 
 ![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green?style=for-the-badge&logo=microsoftexcel)
 ![SQL](https://img.shields.io/badge/SQL-Database-blue?style=for-the-badge&logo=mysql)
@@ -32,26 +32,34 @@ I enjoy turning raw data into meaningful insights using:
 - Pivot Tables
 - Google Sheets
 
+  ## 💼 Professional Experience Highlights
+
+- Analyzed FMCG sales performance across regions, channels, and SKUs to support commercial decision-making.
+- Developed sales tracking reports and dashboards for monitoring targets, achievements, and performance gaps.
+- Built incentive tracking models to support accurate reward calculations for sales teams.
+- Conducted market intelligence research covering competitor pricing, product availability, and market trends.
+- Improved reporting processes using Excel automation, Power BI dashboards, and structured data collection systems.
+
 ## Projects
 
 ## 📈 Big Mart Sales Performance Dashboard (Power BI):  
-I Built a multi-page Power BI dashboard for regional sales tracking at Big Mart store, 
-This dashboard provides an overview of product and outlet sales performance across a 9-year period. It highlights key sales trends, top-performing categories, outlet performance, and customer preferences based on product fat content.
+I built a multi-page Power BI dashboard to analyze regional sales performance at Big Mart. The dashboard provides insights into product performance, outlet contribution, sales trends, and customer preferences across a 9-year period.
 
-## Key Insights:
+### 📌 Key Insights
 
--Total sales generated amounted to 19M.
--Fruits & Vegetables emerged as the highest-performing product category.
--Others recorded the lowest sales performance among all categories.
--Supermarket Type1 was the leading outlet type, contributing 69.48% of total sales.
--Low-Fat products generated 11.2M in sales, making them the most preferred product segment.
--The highest outlet sales were recorded in 1985, while the lowest sales occurred in 1998
+- Total sales generated amounted to **19M**.
+- Fruits & Vegetables emerged as the highest-performing product category.
+- Others recorded the lowest sales performance among all categories.
+- Supermarket Type1 was the leading outlet type, contributing **69.48%** of total sales.
+- Low-Fat products generated **11.2M** in sales, making them the most preferred product segment.
+- The highest outlet sales were recorded in **1985**, while the lowest sales occurred in **1998**.
 
 <img width="1492" height="835" alt="Big Mart" src="https://github.com/user-attachments/assets/f604dd53-1325-49b6-9fe0-dda0228fc950" />
 
 ## 📊 FMCG Sales Performance Dashboard (Power BI): 
 
-This report provides a comprehensive analysis of the company’s total sales performance from 2022 to 2024. The analysis covers sales performance across different channels, categories, SKUs, and regions using both sales value and units sold as key performance indicators.
+This report provides a comprehensive analysis of the company’s total sales performance from 2022 to 2024.
+
 ## The report highlights:
 
 Channel Performance Analysis (Value and Units Sold)
@@ -63,7 +71,7 @@ Year-on-Year Growth Trends from 2022 to 2024
 <img width="1482" height="835" alt="image" src="https://github.com/user-attachments/assets/3ed2abf5-d2f0-47ad-8aa6-9bccb295b0da" />
 
 
- ## Sales Operations & Market Intelligence Research
+## 📍 Sales Operations & Market Intelligence Analytics
 I Conducted end-to-end data research and operational analysis for a growing FMCG company, developing a structured framework to improve sales force performance, market visibility, and competitive intelligence.
 
 ## What I Did:
