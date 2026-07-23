@@ -124,6 +124,94 @@ supported accurate, timely incentive disbursements for a 20+ person promoter tea
 - Supported incentive management for 20+ sales promoters through automated performance tracking models.
 - Improved market intelligence processes through structured competitor pricing and product availability research.
 
+# SQL Basics Practice
+
+## 📌 Overview
+
+This repository contains my SQL practice exercises as part of my journey to becoming a Data Analyst.
+
+These exercises demonstrate my understanding of SQL fundamentals including data retrieval, filtering, logical operators, sorting, and querying relational databases.
+
+---
+
+## 🛠 Tools Used
+
+- SQL
+- Programiz SQL Online Editor
+
+---
+
+## 📂 Exercise 1 - Filtering Records with WHERE
+
+### Objective
+
+Retrieve customers who are **22 years old** from the `Customers` table.
+
+### SQL Query
+
+```sql
+SELECT age, first_name
+FROM Customers
+WHERE age = 22;
+```
+
+### Result
+
+The query returned two customers:
+
+| Age | First Name |
+|------|------------|
+|22|Robert|
+|22|David|
+
+### Skills Demonstrated
+
+- SELECT statement
+- WHERE clause
+- Filtering records
+- Retrieving specific columns
+
+![Exercise 1](images/sql-where-clause.png)
+
+## 📂 Exercise 2 - Using OR Operator
+
+### Objective
+
+Retrieve customers who are either **22 years old** or **25 years old**.
+
+### SQL Query
+
+```sql
+SELECT age, first_name
+FROM Customers
+WHERE age = 22 OR age = 25;
+```
+
+### Result
+
+| Age | First Name |
+|------|------------|
+|22|Robert|
+|22|David|
+|25|John|
+
+### Skills Demonstrated
+
+- Logical operators (OR)
+- Multiple filtering conditions
+- Data retrieval
+
+![Exercise 2](images/sql-or-operator.png)
+
+
+Through these exercises, I learned how to:
+
+- Query data from relational databases
+- Filter records using the WHERE clause
+- Apply logical operators like OR
+- Return only the columns needed
+- Interpret SQL query results
+
 ## 🌱 Currently Learning
 
 - Advanced SQL
