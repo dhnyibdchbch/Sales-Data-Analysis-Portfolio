@@ -2,7 +2,7 @@
 
 Hi, I'm **Damilola Inusa**, a Data Analyst with experience in FMCG sales analytics, commercial reporting, and business intelligence.
 
-I transform raw sales data into actionable insights using **Excel, SQL, Power BI, and PowerPoint**, helping commercial teams understand performance, identify opportunities, and make data-driven decisions.
+I transform raw sales data into actionable insights using **Excel, SQL, Power BI, and PowerPoint**, helping sales and commercial teams understand performance, identify opportunities, and make data-driven decisions.
 
 ## Data Analyst
 
@@ -111,7 +111,7 @@ I Conducted end-to-end data research and operational analysis for a growing FMCG
 
 
 ## Monthly Sales Growth & Incentive Model:  
-Excel Designed an Excel-based model to track monthly sales growth against targets and 
+I Designed Excel-based model to track monthly sales growth against targets and 
 calculate promoter incentive payouts. Model standardized a previously manual process and 
 supported accurate, timely incentive disbursements for a 20+ person promoter team. 
 
@@ -171,7 +171,8 @@ The query returned two customers:
 - Filtering records
 - Retrieving specific columns
 
-![Exercise 1](images/sql-where-clause.png)
+<img width="1885" height="867" alt="Sql 3" src="https://github.com/user-attachments/assets/a4a6722f-f04d-40a7-9431-1daccf610b7f" />
+
 
 ## 📂 Exercise 2 - Using OR Operator
 
@@ -201,7 +202,9 @@ WHERE age = 22 OR age = 25;
 - Multiple filtering conditions
 - Data retrieval
 
-![Exercise 2](images/sql-or-operator.png)
+<img width="1895" height="895" alt="SQL 5" src="https://github.com/user-attachments/assets/c5eb967e-ea06-4af0-b35c-9b6ac13281ca" />
+<img width="1900" height="877" alt="SQL 4" src="https://github.com/user-attachments/assets/6e951950-1168-413e-bd90-58cee88e1883" />
+
 
 
 Through these exercises, I learned how to:
